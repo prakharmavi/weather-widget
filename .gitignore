@@ -1,0 +1,33 @@
+# --- Binaries ---
+# Compiled files (the result of go build)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Your specific Waybar binary name
+weather-widget
+
+# --- Security ---
+# Never commit your API keys!
+.env
+config.json
+secrets.yaml
+*.pem
+
+# --- Dependencies ---
+# Only ignore vendor if you aren't using 'go mod vendor'
+# vendor/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+
+# --- Tooling & IDEs ---
+# Go specific
+go.work
+# JetBrains
+.idea/
+# VS Code
+.vscode/
+*.code-workspace
